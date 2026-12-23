@@ -1,0 +1,6 @@
+<svg width="132" height="28" viewBox="0 0 132 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IDADE: 22 anos">
+  <rect x="0.5" y="0.5" width="131" height="27" rx="6" fill="#1f2335" stroke="#3b4261" stroke-width="1"/>
+  <path d="M1 6C1 3.23858 3.23858 1 6 1H60V27H6C3.23858 27 1 24.7614 1 22V6Z" fill="#24283b"/>
+  <text x="30.5" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#7aa2f7" letter-spacing="0.8">IDADE</text>
+  <text x="96.0" y="18" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#c0caf5">22 anos</text>
+</svg>

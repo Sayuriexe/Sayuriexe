@@ -1,0 +1,86 @@
+<svg width="880" height="264" viewBox="0 0 880 264" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Distribuição Real de Linguagens">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="880" y2="264" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#16161e"/>
+      <stop offset="100%" stop-color="#1f2335"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="32" y="86" width="816" height="18" rx="9"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="262" rx="16" fill="url(#lbg)" stroke="#292e42" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="32" y="42" class="sans" font-size="19" font-weight="700" fill="#c0caf5">Distribuição Real de Linguagens</text>
+  <text x="32" y="64" class="sans" font-size="12.5" fill="#787c99">Calculada pelos bytes de código de todos os 6 repositórios (públicos + privados)</text>
+
+  <!-- Pill badge -->
+  <rect x="692" y="26" width="156" height="28" rx="14" fill="#24283b" stroke="#7aa2f7" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="770" y="44" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#7dcfff">6 repos · 4 privados</text>
+
+  <!-- Stacked progress bar -->
+  <rect x="32" y="86" width="816" height="18" rx="9" fill="#292e42"/>
+  <g clip-path="url(#barClip)">
+    <rect x="32.00" y="86" width="574.01" height="18" fill="#7aa2f7"/><rect x="606.01" y="86" width="102.63" height="18" fill="#bb9af7"/><rect x="708.63" y="86" width="66.10" height="18" fill="#9ece6a"/><rect x="774.74" y="86" width="64.54" height="18" fill="#e0af68"/><rect x="839.28" y="86" width="7.32" height="18" fill="#f7768e"/><rect x="846.60" y="86" width="2.00" height="18" fill="#7dcfff"/>
+  </g>
+
+  <!-- Language grid -->
+  
+    <g transform="translate(32, 128)">
+      <circle cx="6" cy="9" r="5" fill="#7aa2f7"/>
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="600" fill="#c0caf5">TypeScript</text>
+      <rect x="132" y="5" width="160" height="8" rx="4" fill="#292e42"/>
+      <rect x="132" y="5" width="112.6" height="8" rx="4" fill="#7aa2f7"/>
+      <text x="306" y="13" class="mono" font-size="12" font-weight="600" fill="#a9b1d6">70.3%</text>
+      <text x="394" y="13" text-anchor="end" class="mono" font-size="11" fill="#565f89">484.0 KB</text>
+    </g>
+    <g transform="translate(452, 128)">
+      <circle cx="6" cy="9" r="5" fill="#bb9af7"/>
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="600" fill="#c0caf5">CSS</text>
+      <rect x="132" y="5" width="160" height="8" rx="4" fill="#292e42"/>
+      <rect x="132" y="5" width="20.1" height="8" rx="4" fill="#bb9af7"/>
+      <text x="306" y="13" class="mono" font-size="12" font-weight="600" fill="#a9b1d6">12.6%</text>
+      <text x="394" y="13" text-anchor="end" class="mono" font-size="11" fill="#565f89">86.5 KB</text>
+    </g>
+    <g transform="translate(32, 162)">
+      <circle cx="6" cy="9" r="5" fill="#9ece6a"/>
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="600" fill="#c0caf5">Shell</text>
+      <rect x="132" y="5" width="160" height="8" rx="4" fill="#292e42"/>
+      <rect x="132" y="5" width="13.0" height="8" rx="4" fill="#9ece6a"/>
+      <text x="306" y="13" class="mono" font-size="12" font-weight="600" fill="#a9b1d6"> 8.1%</text>
+      <text x="394" y="13" text-anchor="end" class="mono" font-size="11" fill="#565f89">55.7 KB</text>
+    </g>
+    <g transform="translate(452, 162)">
+      <circle cx="6" cy="9" r="5" fill="#e0af68"/>
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="600" fill="#c0caf5">JavaScript</text>
+      <rect x="132" y="5" width="160" height="8" rx="4" fill="#292e42"/>
+      <rect x="132" y="5" width="12.7" height="8" rx="4" fill="#e0af68"/>
+      <text x="306" y="13" class="mono" font-size="12" font-weight="600" fill="#a9b1d6"> 7.9%</text>
+      <text x="394" y="13" text-anchor="end" class="mono" font-size="11" fill="#565f89">54.4 KB</text>
+    </g>
+    <g transform="translate(32, 196)">
+      <circle cx="6" cy="9" r="5" fill="#f7768e"/>
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="600" fill="#c0caf5">HTML</text>
+      <rect x="132" y="5" width="160" height="8" rx="4" fill="#292e42"/>
+      <rect x="132" y="5" width="3.0" height="8" rx="4" fill="#f7768e"/>
+      <text x="306" y="13" class="mono" font-size="12" font-weight="600" fill="#a9b1d6"> 0.9%</text>
+      <text x="394" y="13" text-anchor="end" class="mono" font-size="11" fill="#565f89">6.2 KB</text>
+    </g>
+    <g transform="translate(452, 196)">
+      <circle cx="6" cy="9" r="5" fill="#7dcfff"/>
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="600" fill="#c0caf5">Dockerfile</text>
+      <rect x="132" y="5" width="160" height="8" rx="4" fill="#292e42"/>
+      <rect x="132" y="5" width="3.0" height="8" rx="4" fill="#7dcfff"/>
+      <text x="306" y="13" class="mono" font-size="12" font-weight="600" fill="#a9b1d6"> 0.2%</text>
+      <text x="394" y="13" text-anchor="end" class="mono" font-size="11" fill="#565f89">1.2 KB</text>
+    </g>
+
+  <!-- Footer -->
+  <line x1="32" y1="230" x2="848" y2="230" stroke="#292e42" stroke-width="1"/>
+  <text x="32" y="249" class="mono" font-size="10.8" fill="#565f89">Volume total analisado: 688.0 KB  ·  Atualizado em Dez 2026</text>
+</svg>
