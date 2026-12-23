@@ -28,8 +28,8 @@
   <text x="367" y="38" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#bb9af7">Private</text>
 
   <!-- Description -->
-  <text x="22" y="76" class="sans" font-size="12.5" fill="#a9b1d6">TypeScript &amp; CSS web catalog prepared with</text>
-  <text x="22" y="95" class="sans" font-size="12.5" fill="#a9b1d6">containerized deployment via Dockerfile.</text>
+  <text x="22" y="76" class="sans" font-size="11.7" fill="#a9b1d6">Fullstack catalog with admin panel, CSV &amp; S3/local uploads</text>
+  <text x="22" y="95" class="sans" font-size="11.7" fill="#a9b1d6">built with Next.js 15, Prisma, PostgreSQL &amp; Docker.</text>
 
   <!-- Language bar -->
   <rect x="22" y="114" width="376" height="6" rx="3" fill="#292e42"/>

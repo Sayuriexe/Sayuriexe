@@ -40,8 +40,8 @@
 Hey! I'm **Willyan Henrique**, also known as **Sayuri**. I'm <!-- AGE_EN -->22<!-- /AGE_EN --> years old *(automatically updated every Oct 20 via GitHub Actions)*, based in **São Paulo, Brazil**, working as a **Fullstack Developer** focused on building modern, responsive, and well-structured web applications.
 
 - 🎓 **Education:** Systems Analysis and Development (ADS) — *Universidade Cruzeiro do Sul* (06/2024 – 06/2026)
-- 🚀 **Current focus:** Fullstack development with **TypeScript**, **React / Next.js**, **Docker**, and **Shell / Linux** automation
-- 🧩 **What I enjoy building:** Clean interfaces, full web systems, containerized catalogs, and practical scripts
+- 🚀 **Current focus:** Fullstack development with **TypeScript**, **React / Next.js**, **Prisma / Supabase**, **Docker**, and **Linux / Shell** automation
+- 🧩 **What I enjoy building:** Web & mobile apps (PWA/Capacitor), Chrome extensions (MV3), containerized fullstack catalogs, and cloud infra
 - 🌐 **Languages:** Portuguese (native) · Versão em português disponível [aqui](./README.md)
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -50,22 +50,30 @@ Hey! I'm **Willyan Henrique**, also known as **Sayuri**. I'm <!-- AGE_EN -->22<!
 
 <div align="center">
 
-#### Frontend & Interface
+#### Frontend, Mobile & Extensions
 ![TypeScript](https://img.shields.io/badge/TypeScript-1f2335?style=for-the-badge&logo=typescript&logoColor=7aa2f7)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1f2335?style=for-the-badge&logo=javascript&logoColor=e0af68)
 ![React](https://img.shields.io/badge/React-1f2335?style=for-the-badge&logo=react&logoColor=7dcfff)
 ![Next.js](https://img.shields.io/badge/Next.js-1f2335?style=for-the-badge&logo=nextdotjs&logoColor=c0caf5)
+![Vite](https://img.shields.io/badge/Vite-1f2335?style=for-the-badge&logo=vite&logoColor=bb9af7)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1f2335?style=for-the-badge&logo=tailwindcss&logoColor=7dcfff)
+![Capacitor](https://img.shields.io/badge/Capacitor-1f2335?style=for-the-badge&logo=capacitor&logoColor=7aa2f7)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_MV3-1f2335?style=for-the-badge&logo=googlechrome&logoColor=9ece6a)
 ![CSS3](https://img.shields.io/badge/CSS3-1f2335?style=for-the-badge&logo=css&logoColor=bb9af7)
 ![HTML5](https://img.shields.io/badge/HTML5-1f2335?style=for-the-badge&logo=html5&logoColor=f7768e)
 
-#### Backend & Automation
+#### Backend, AI & Automation
 ![Python](https://img.shields.io/badge/Python-1f2335?style=for-the-badge&logo=python&logoColor=e0af68)
+![Prisma](https://img.shields.io/badge/Prisma-1f2335?style=for-the-badge&logo=prisma&logoColor=c0caf5)
+![Supabase](https://img.shields.io/badge/Supabase-1f2335?style=for-the-badge&logo=supabase&logoColor=9ece6a)
+![Zod](https://img.shields.io/badge/Zod-1f2335?style=for-the-badge&logo=zod&logoColor=7aa2f7)
+![Gemini API](https://img.shields.io/badge/Gemini_API-1f2335?style=for-the-badge&logo=googlegemini&logoColor=bb9af7)
 ![Shell Script](https://img.shields.io/badge/Shell_Script-1f2335?style=for-the-badge&logo=gnubash&logoColor=9ece6a)
 
 #### DevOps & Infrastructure
 ![Docker](https://img.shields.io/badge/Docker-1f2335?style=for-the-badge&logo=docker&logoColor=7aa2f7)
 ![Linux](https://img.shields.io/badge/Linux-1f2335?style=for-the-badge&logo=linux&logoColor=e0af68)
+![Caddy](https://img.shields.io/badge/Caddy-1f2335?style=for-the-badge&logo=caddy&logoColor=9ece6a)
 
 #### Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2335?style=for-the-badge&logo=postgresql&logoColor=7aa2f7)

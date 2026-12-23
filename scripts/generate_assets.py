@@ -29,10 +29,10 @@ PROJECTS = [
         "visibility_en": "Private",
         "date_pt": "Dez 2026",
         "date_en": "Dec 2026",
-        "desc_pt": "Aplicação web desenvolvida com foco em TypeScript",
-        "desc2_pt": "e estilização moderna (CSS, JavaScript e HTML).",
-        "desc_en": "Web application built primarily with TypeScript",
-        "desc2_en": "and modern styling (CSS, JavaScript & HTML).",
+        "desc_pt": "App mobile-first estilo OP.GG / Mobalytics para jogos gacha",
+        "desc2_pt": "(React, Vite, Tailwind, Capacitor, Supabase e Gemini API).",
+        "desc_en": "Mobile-first OP.GG / Mobalytics-style app for gacha games",
+        "desc2_en": "(React, Vite, Tailwind, Capacitor, Supabase & Gemini API).",
         "langs": [
             ("TypeScript", 207380, "#7aa2f7"),
             ("CSS", 28130, "#bb9af7"),
@@ -48,10 +48,10 @@ PROJECTS = [
         "visibility_en": "Private",
         "date_pt": "Dez 2026",
         "date_en": "Dec 2026",
-        "desc_pt": "Catálogo web em TypeScript e CSS com ambiente",
-        "desc2_pt": "conteinerizado via Dockerfile.",
-        "desc_en": "TypeScript & CSS web catalog prepared with",
-        "desc2_en": "containerized deployment via Dockerfile.",
+        "desc_pt": "Catálogo fullstack com painel admin, CSV e upload S3/local",
+        "desc2_pt": "em Next.js 15, Prisma, PostgreSQL, Docker e Playwright.",
+        "desc_en": "Fullstack catalog with admin panel, CSV & S3/local uploads",
+        "desc2_en": "built with Next.js 15, Prisma, PostgreSQL & Docker.",
         "langs": [
             ("TypeScript", 288231, "#7aa2f7"),
             ("CSS", 45821, "#bb9af7"),
@@ -67,10 +67,10 @@ PROJECTS = [
         "visibility_en": "Private",
         "date_pt": "Dez 2026",
         "date_en": "Dec 2026",
-        "desc_pt": "Automação e gerenciamento em Shell Script para",
-        "desc2_pt": "infraestrutura de servidor Minecraft.",
-        "desc_en": "Shell scripting automation and management for",
-        "desc2_en": "Minecraft server infrastructure.",
+        "desc_pt": "Infraestrutura ARM64 na Oracle Cloud (Shell, systemd,",
+        "desc2_pt": "Caddy HTTPS, backups via rclone/Drive e DiscordSRV).",
+        "desc_en": "ARM64 Oracle Cloud infra with Shell, systemd, Caddy HTTPS,",
+        "desc2_en": "automated rclone backups to Drive & DiscordSRV setup.",
         "langs": [
             ("Shell", 57076, "#9ece6a"),
         ],
@@ -83,10 +83,10 @@ PROJECTS = [
         "visibility_en": "Private",
         "date_pt": "Ago 2026",
         "date_en": "Aug 2026",
-        "desc_pt": "Projeto web em JavaScript e CSS voltado à",
-        "desc2_pt": "visualização e organização de insights.",
-        "desc_en": "JavaScript & CSS web project focused on",
-        "desc2_en": "organizing and visualizing insights.",
+        "desc_pt": "Extensão Chrome (MV3) para vendedores da Shopee simularem",
+        "desc2_pt": "preços, comissões, impostos e lucro direto no anúncio.",
+        "desc_en": "Chrome Extension (MV3) for Shopee sellers to simulate",
+        "desc2_en": "pricing, fees, taxes & net margin right on the page.",
         "langs": [
             ("JavaScript", 49476, "#e0af68"),
             ("CSS", 12887, "#bb9af7"),
@@ -415,8 +415,8 @@ def build_project_card(proj: dict, lang_mode: str) -> str:
   <text x="367" y="38" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="{proj['accent']}">{escape(vis)}</text>
 
   <!-- Description -->
-  <text x="22" y="76" class="sans" font-size="12.5" fill="#a9b1d6">{escape(desc1)}</text>
-  <text x="22" y="95" class="sans" font-size="12.5" fill="#a9b1d6">{escape(desc2)}</text>
+  <text x="22" y="76" class="sans" font-size="11.7" fill="#a9b1d6">{escape(desc1)}</text>
+  <text x="22" y="95" class="sans" font-size="11.7" fill="#a9b1d6">{escape(desc2)}</text>
 
   <!-- Language bar -->
   <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="3" fill="#292e42"/>
