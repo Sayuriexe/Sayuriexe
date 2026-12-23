@@ -37,7 +37,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-Olá! Sou o **Willyan Henrique**, mas pode me chamar de **Sayuri**. Tenho <!-- AGE_PT -->22<!-- /AGE_PT --> anos *(idade atualizada automaticamente todo dia 20/10 via GitHub Actions)*, sou de **São Paulo, SP** e atuo como **Desenvolvedor Fullstack**, focado em transformar ideias em aplicações web modernas, performáticas e bem estruturadas.
+Olá! Sou o **Willyan Henrique**, mas pode me chamar de **Sayuri**. Tenho <!-- AGE_PT -->22<!-- /AGE_PT --> anos, sou de **São Paulo, SP** e atuo como **Desenvolvedor Fullstack**, focado em transformar ideias em aplicações web modernas, performáticas e bem estruturadas.
 
 - 🎓 **Formação:** Análise e Desenvolvimento de Sistemas — *Universidade Cruzeiro do Sul* (06/2024 – 06/2026)
 - 🚀 **Foco atual:** Desenvolvimento Fullstack com **TypeScript**, **React / Next.js**, **Prisma / Supabase**, **Docker** e automação **Linux / Shell**
